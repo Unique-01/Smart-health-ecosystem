@@ -1,0 +1,62 @@
+{
+  "short_name": "Smart Health",
+  "name": "Smart Health - Sickle Cell Disease Management",
+  "description": "A comprehensive healthcare management system for sickle cell disease patients",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#3B82F6",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "categories": ["health", "medical", "lifestyle"],
+  "lang": "en",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View your health dashboard",
+      "url": "/dashboard",
+      "icons": [{ "src": "logo192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Health Records",
+      "short_name": "Health",
+      "description": "View your health records",
+      "url": "/health-records",
+      "icons": [{ "src": "logo192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Medications",
+      "short_name": "Meds",
+      "description": "Manage your medications",
+      "url": "/medications",
+      "icons": [{ "src": "logo192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Education",
+      "short_name": "Learn",
+      "description": "Access educational content",
+      "url": "/education",
+      "icons": [{ "src": "logo192.png", "sizes": "192x192" }]
+    }
+  ]
+} 
